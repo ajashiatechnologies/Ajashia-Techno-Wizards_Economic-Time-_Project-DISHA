@@ -18,3 +18,13 @@ node_modules/
 
 # Misc
 .DS_Store
+
+# Next.js
+frontend/.next/
+.next/
+
+# Node
+node_modules/
+
+# Logs
+*.log
